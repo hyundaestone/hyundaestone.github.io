@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slrlaltidtyd-dot.github.io/sitemap.xml
