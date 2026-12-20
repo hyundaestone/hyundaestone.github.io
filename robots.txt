@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://slrlaltidtyd-dot.github.io/sitemap.xml
+Sitemap: https://hyundaestone.github.io/sitemap.xml
