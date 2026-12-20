@@ -21,7 +21,7 @@
   <script>
     var frame = document.getElementById('frame');
     frame.addEventListener('load', function () {
-      var m = location.hash.match(/y=(\d+)/);
+      var m = location.search.match(/y=(\d+)/);
       if (m) frame.contentWindow.scrollTo(0, parseInt(m[1], 10));
     });
   </script>
